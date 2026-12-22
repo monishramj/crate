@@ -8,8 +8,7 @@ import (
 )
 
 func main() {
-	dir := flag.String("dir", "/Users/monishramj", "")
-	fmt.Println(*dir)
+	dir := flag.String("dir", ".", "")
 	flag.Parse()
 
 	listFiles(*dir)
